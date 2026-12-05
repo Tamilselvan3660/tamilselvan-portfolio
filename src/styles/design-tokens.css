@@ -1,0 +1,53 @@
+:root {
+  /* Core Palette — Midnight Black + Crimson Red + Neon Red */
+  --bg-primary: #08080c;
+  --bg-secondary: #110d12;
+  --bg-card: #171018;
+
+  --accent-primary: #b91c3b;
+  --accent-neon: #ff1744;
+  --accent-soft: #ff647c;
+
+  --text-primary: #ffffff;
+  --text-elevated: #dfdfe6;
+  --text-muted: #a0a0aa;
+  --text-subtle: #6e6a75;
+
+  /* Glassmorphism Surfaces with Dark Red Undertones */
+  --glass-bg-nav: rgba(8, 8, 12, 0.78);
+  --glass-bg-card: rgba(23, 16, 24, 0.64);
+  --glass-bg-elevated: rgba(17, 13, 18, 0.88);
+
+  /* Borders & Specular Edges */
+  --border-subtle: rgba(160, 160, 170, 0.14);
+  --border-accent: rgba(185, 28, 59, 0.38);
+  --border-neon: rgba(255, 23, 68, 0.55);
+  --border-specular: rgba(255, 255, 255, 0.14);
+
+  /* Gradients */
+  --gradient-crimson: linear-gradient(135deg, #b91c3b 0%, #ff1744 52%, #ff647c 100%);
+  --gradient-crimson-soft: linear-gradient(135deg, #ffffff 0%, #ff647c 55%, #b91c3b 100%);
+
+  /* Shadows & Subtle Glows */
+  --shadow-card:
+    0 14px 40px -10px rgba(4, 3, 6, 0.82),
+    inset 0 1px 0 0 rgba(255, 100, 124, 0.12);
+  --shadow-elevated:
+    0 24px 64px -12px rgba(4, 3, 6, 0.92),
+    inset 0 1px 0 0 rgba(255, 100, 124, 0.18);
+  --glow-crimson: 0 0 28px -6px rgba(185, 28, 59, 0.52);
+  --glow-neon: 0 0 26px -6px rgba(255, 23, 68, 0.48);
+  --glow-soft: 0 0 24px -6px rgba(255, 100, 124, 0.42);
+
+  /* Radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-base: 300ms;
+  --duration-slow: 600ms;
+}
